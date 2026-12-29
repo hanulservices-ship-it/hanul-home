@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Hanul Services</title>
+<script>
+var T = 'https://transfer.hanulservices.com/?service=';
+var go = {
+  'track': 'https://track.hanulservices.com/',
+  'catalog': 'https://catalog.hanulservices.com/',
+  'pay': 'https://pay.hanulservices.com/',
+  'cs-talk': 'https://help.hanulservices.com/',
+  'box-request': 'https://seacargo.hanulservices.com/',
+  'services/of': 'https://order.hanulservices.com/',
+  'services/pa-bs': 'https://buy.hanulservices.com/',
+  'services/air-cargo': 'https://aircargo.hanulservices.com/',
+  'services/krbt': T + 'krbt',
+  'services/krbt-rush': T + 'krbtr',
+  'services/thbt': T + 'thbt'
+};
+var path = location.pathname.toLowerCase().replace(/(\/index\.html)?\/*$/, '');
+for (var k in go) if (path.endsWith('/' + k)) { location.replace(go[k]); break; }
+</script>
+</head>
+<body style="font-family:sans-serif;text-align:center;padding:40px 20px">
+<h1>Page not found</h1>
+<p><a href="https://www.hanulservices.com/">Go to the Hanul Services home page</a></p>
+</body>
+</html>
+<!-- v1a -->
