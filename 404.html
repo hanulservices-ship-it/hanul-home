@@ -18,7 +18,9 @@ var go = {
   'services/air-cargo': 'https://aircargo.hanulservices.com/',
   'services/krbt': T + 'krbt',
   'services/krbt-rush': T + 'krbtr',
-  'services/thbt': T + 'thbt'
+  'services/thbt': T + 'thbt',
+  'privacy-policy': 'https://privacy.hanulservices.com/',
+  'terms': 'https://terms.hanulservices.com/'
 };
 var path = location.pathname.toLowerCase().replace(/(\/index\.html)?\/*$/, '');
 for (var k in go) if (path.endsWith('/' + k)) { location.replace(go[k]); break; }
@@ -29,4 +31,4 @@ for (var k in go) if (path.endsWith('/' + k)) { location.replace(go[k]); break; 
 <p><a href="https://www.hanulservices.com/">Go to the Hanul Services home page</a></p>
 </body>
 </html>
-<!-- v1a -->
+<!-- v1b -->
